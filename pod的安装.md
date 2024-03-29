@@ -1,4 +1,4 @@
-
+# 参考：https://www.jianshu.com/p/23844a64f21f
 <p>1.首先查看ruby</a>的版本(目的:检测是否安装,因为pod是基于rudy安装的) <code>ruby -v</code></p>
 
 <p>2.查看源(目的:检测rudy的源) <code>gem sources -l</code></p>
